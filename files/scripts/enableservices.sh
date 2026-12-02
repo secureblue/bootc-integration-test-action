@@ -10,7 +10,6 @@ systemctl unmask sshd.service
 systemctl enable sshd.service
 
 systemctl unmask sshd.socket
-systemctl enable sshd.socket
 
 # sshd-unix-local.socket only exists at runtime so we can unmask it
 # but cannot enable it at build-time.
